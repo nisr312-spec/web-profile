@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Wallpaper JPG</title>
+  <style>
+    body {
+      background-image: url('wallpaper.jpg) */
+      background-size: cover; /* supaya menutupi seluruh layar */
+      background-repeat: no-repeat; /* supaya tidak berulang */
+      background-attachment: fixed; /* agar tidak ikut scroll */
+    }
+  </style>
+</head>
+<body>
+  <h1 style="color: white; text-align: center;">Selamat Datang!</h1>
+</body>
+</html>
